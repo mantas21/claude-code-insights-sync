@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Safety check: block pushes containing data files
+if git diff --stat --cached HEAD~1 2>/dev/null | grep -q '\.json'; then
+  echo "BLOCKED: JSON data files detected in commit. Wrong repo?"
+  exit 1
+fi
+
+# Also check all unpushed commits
+for commit in $(git log @{u}..HEAD --format=%H 2>/dev/null); do
+  if git diff-tree --no-commit-id --name-only -r "$commit" | grep -qE '\.(json|html)$'; then
+    echo "BLOCKED: Data files (.json/.html) found in commit $commit. Wrong repo?"
+    exit 1
+  fi
+done

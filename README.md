@@ -137,6 +137,16 @@ See [`context/CLAUDE.md.example`](context/CLAUDE.md.example) for the expected fo
 2. Merges into local `~/.claude/usage-data/`
 3. Prompts you to run `/insights` in Claude Code
 
+## Safety
+
+This OSS repo includes a pre-push hook that blocks accidental pushes of data files (`.json`, `.html`). After cloning, activate it:
+
+```bash
+git config core.hooksPath .githooks
+```
+
+The `.gitignore` also excludes all data patterns (`20*-W*/`, `*.html`, `.env`, `context/CLAUDE.md`).
+
 ## License
 
 MIT
