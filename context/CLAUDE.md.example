@@ -1,0 +1,19 @@
+# Shared Claude Code Context
+
+Generated from combined insights (N sessions across machine-a, machine-b, machine-c).
+Last updated: YYYY-MM-DD
+
+## Working Style
+
+- Execute tasks directly. Do not explore the environment before starting unless asked.
+- Minimize confirmations — deliver results, don't ask permission for each step.
+- Check current state before making changes. Verify what's already running before deploying.
+- For infrastructure changes, produce a rollback plan before executing.
+- When planning multi-step work, save the plan as a markdown file so it persists across sessions.
+
+## Environment Context
+
+- **Hosting**: Your hosting provider and setup
+- **Primary user**: The default SSH/operations user
+- **Services**: Key services and how they're managed
+- **Secrets**: Where secrets are stored

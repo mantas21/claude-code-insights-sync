@@ -1,0 +1,5 @@
+.env
+cron.log
+20*-W*/
+*.html
+context/CLAUDE.md
