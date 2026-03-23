@@ -16,6 +16,10 @@ Each machine pushes its Claude Code session data (facets + metadata) organized b
 - **Up**: Each machine pushes session data via cron
 - **Down**: Shared `context/CLAUDE.md` (behavioral rules from insights) is pulled to all machines
 
+## Example Output
+
+Open [`docs/demo-report.html`](docs/demo-report.html) in your browser to see what a combined `/insights` report looks like.
+
 ## Repo Structure
 
 ```
