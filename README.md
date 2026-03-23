@@ -18,7 +18,7 @@ Each machine pushes its Claude Code session data (facets + metadata) organized b
 
 ## Example Output
 
-Open [`docs/demo-report.html`](docs/demo-report.html) in your browser to see what a combined `/insights` report looks like.
+View the [demo report](https://mantas21.github.io/claude-code-insights-sync/docs/demo-report.html) to see what a combined `/insights` report looks like.
 
 ## Repo Structure
 
